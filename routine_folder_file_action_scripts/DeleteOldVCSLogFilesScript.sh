@@ -5,7 +5,7 @@ Days=90
 mkdir -p $LOG_DIR
 LOG_FILE="$LOG_DIR/cleanup_$(date +'%Y-%m-%d').log"
 
-sudo chmod -R 777  $TARGET_DIR
+echo "12345678" | sudo -S chmod -R 777  $TARGET_DIR
 # Log the start of the clean
 echo "Cleanup Files Older than $Days ago started at $(date)" >> "$LOG_FILE"
 

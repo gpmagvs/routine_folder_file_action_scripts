@@ -1,4 +1,0 @@
-- 在此目錄下開啟終端機
-- 確認終端機目錄為當前目錄
-- 終端機輸入 sudo chmod +x ./install.sh
-- 終端機輸入 ./install.sh 或返回目錄使用滑鼠左鍵雙擊 ./install.sh 運行腳本

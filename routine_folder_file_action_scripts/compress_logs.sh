@@ -4,8 +4,6 @@ chmod 777 ${LOG_FILE}
 # 支援多個目錄，用空格分隔
 TARGET_DIRS=(
     "/home/gpm/GPM_AGV_LOG"
-    "/home/gpm/GPM_AGV_LOG2"
-    "/home/gpm/GPM_AGV_LOG3"
 )
 
 yesterday=$(date -d 'yesterday' +%Y-%m-%d)
